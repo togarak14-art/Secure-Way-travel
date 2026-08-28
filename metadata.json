@@ -1,0 +1,6 @@
+{
+  "name": "SafarX - Xavfsiz Aviachiptalar va 5 Yulduzli Mehmonxonalar",
+  "description": "Uyda o'tirib arzon aviachipta xarid qilish, 5 yulduzli lyuks mehmonxonalarni band qilish, to'liq mamlakat qo'llanmasi va 256-bit ma'lumotlar xavfsizligi kafolatlangan mobil sayohat ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
